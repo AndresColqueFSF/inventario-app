@@ -1,29 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1">
+<title>Inventario Sucursal</title>
 
-<link rel="manifest"
-href="manifest.json">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
 
 <script src="https://unpkg.com/html5-qrcode"></script>
-
-<link rel="stylesheet"
-href="style.css">
-
 </head>
 
 <body>
 
-<h1>Inventario</h1>
+<header>
+    <h1>📦 Inventario</h1>
+</header>
 
-<div id="reader"></div>
+<main>
 
-<div id="resultado"></div>
+    <div class="card">
+
+        <div id="reader"></div>
+
+        <div id="estado">
+            Esperando escaneo...
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Último producto</h2>
+
+        <div id="producto">
+            -
+        </div>
+
+        <div id="cantidad">
+            Cantidad: 0
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Resumen</h2>
+
+        <div id="resumen"></div>
+
+    </div>
+
+</main>
+
+<audio id="beep" src="beep.mp3"></audio>
 
 <script src="app.js"></script>
 
