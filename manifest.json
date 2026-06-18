@@ -1,7 +1,8 @@
 {
-  "name":"Inventario",
-  "short_name":"Inventario",
-  "display":"standalone",
-  "start_url":"./",
-  "background_color":"#ffffff"
+  "name": "Inventario Sucursal",
+  "short_name": "Inventario",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "start_url": "./"
 }
