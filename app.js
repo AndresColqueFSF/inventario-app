@@ -1,5 +1,5 @@
 const API_URL =
-"https://docs.google.com/spreadsheets/d/1LMqckYKt55IhLWL9UlDYTVlGSEYhs014dZkY-4vERHU/edit?gid=0#gid=0";
+"PEGA_TU_URL_AQUI";
 
 const beep =
 document.getElementById("beep");
